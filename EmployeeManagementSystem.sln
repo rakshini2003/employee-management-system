@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35825.156 d17.13
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EmployeeManagement.API", "EmployeeManagement.API\EmployeeManagement.API.csproj", "{58973A90-9B5F-47BA-A62D-95C9A5218281}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EmployeeManagement.BFF", "EmployeeManagement.BFF\EmployeeManagement.BFF.csproj", "{BF937293-CE28-42CF-8842-50E72AACD0B0}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{58973A90-9B5F-47BA-A62D-95C9A5218281}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{58973A90-9B5F-47BA-A62D-95C9A5218281}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{58973A90-9B5F-47BA-A62D-95C9A5218281}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{58973A90-9B5F-47BA-A62D-95C9A5218281}.Release|Any CPU.Build.0 = Release|Any CPU
+		{BF937293-CE28-42CF-8842-50E72AACD0B0}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BF937293-CE28-42CF-8842-50E72AACD0B0}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BF937293-CE28-42CF-8842-50E72AACD0B0}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BF937293-CE28-42CF-8842-50E72AACD0B0}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {F929B28A-A9A5-4208-8EC8-F54049DC6752}
+	EndGlobalSection
+EndGlobal

@@ -1,0 +1,6 @@
+@EmployeeManagement.BFF_HostAddress = http://localhost:5005
+
+GET {{EmployeeManagement.BFF_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

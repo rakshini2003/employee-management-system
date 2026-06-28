@@ -1,0 +1,17 @@
+# visual studio
+
+.vs/
+bin/
+obj/
+
+#user files
+*.user
+*.suo
+
+#Build output
+Debug/
+Release/
+
+node_modules/
+
+*.log
